@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sumit-sh-08.github.io/Style_web/sitemap.xml
